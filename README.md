@@ -1,4 +1,4 @@
-# DiBella
+# Dibella
 
 A lightweight print production assistant for web. Upload a print file, preview it, and configure finishing options with business rules enforced on the backend.
 
