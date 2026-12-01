@@ -7,3 +7,31 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+
+main {
+    padding: 1rem;
+}
+
+.input {
+    color: lightgrey;
+    background-color: grey;
+    outline: 2px solid darkgrey;
+    width: 200px;
+}
+
+.input:hover {
+    cursor: pointer;
+    outline-offset: 4px;
+}
+
+.file-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
