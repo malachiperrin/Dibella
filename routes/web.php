@@ -2,13 +2,13 @@
 
 use Illuminate\Support\Facades\Route;
 Use App\Http\Controllers\DocumentController;
-use App\Http\Controllers\FileController;
+
 
 Route::get('/', function () {
     return view('welcome');
 });
 
-Route::post('file/upload', [FileController::class, 'store'])->name('file.store');
+
 Route::get('documents/view', function () {
     return view('documents.index');
 });
